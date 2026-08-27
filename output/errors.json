@@ -1,0 +1,6 @@
+[
+  {
+    "url": "https://books.toscrape.com/catalogue/this-book-does-not-exist_9999/index.html",
+    "reason": "https://books.toscrape.com/catalogue/this-book-does-not-exist_9999/index.html returned status 404"
+  }
+]

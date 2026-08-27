@@ -73,12 +73,12 @@ The data is already in the HTML that the server sends, so loading the page in a 
 
 ```json
 {
-  "start_time": "2026-08-27T12:00:00Z",
-  "duration_seconds": 17.1,
-  "pages_fetched": 61,
-  "cache_hits": 3,
+  "start_time": "2026-08-27T07:39:55Z",
+  "duration_seconds": 7.65,
+  "pages_fetched": 60,
+  "cache_hits": 63,
   "valid_records": 60,
-  "invalid_records": 0,
+  "invalid_records": 1,
   "failed_pages": 1
 }
 ```
